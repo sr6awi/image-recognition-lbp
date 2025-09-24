@@ -1,7 +1,7 @@
 # 🖼️ Image Recognition using LBP (Local Binary Patterns)
 
 🚀 A C++ project implementing **Object Recognition** using **Local Binary Patterns (LBP)** with a **custom image processing library**.  
-This was my **Image Processing Final Project**, which also won **Best Project in Class** 🏆.
+This was my **Image Processing Final Project**, which also showed my interest and concentration in ML practices.
 
 ---
 
@@ -24,7 +24,10 @@ This project applies LBP in **object classification** using custom-built image p
 ┣ 📜 Image.h → Customed image processing header (with LBP implementation)  
 ┣ 📜 Test.cpp → Main program to run object recognition  
 ┣ 📜 README.md → Project documentation  
- You can test with apple and banana images the LBP algorithm restricts to convert a grayscale image first it 's handled in ('Test.cpp')
+
+📝 **Note:**  
+You can test the project with **apple** and **banana** images.  
+The LBP algorithm first converts the input image to **grayscale**, and this preprocessing is handled inside **`Test.cpp`**.
 ---
 
 ## ⚙️ Tech Stack
