@@ -24,7 +24,7 @@ This project applies LBP in **object classification** using custom-built image p
 ┣ 📜 Image.h → Customed image processing header (with LBP implementation)  
 ┣ 📜 Test.cpp → Main program to run object recognition  
 ┣ 📜 README.md → Project documentation  
-## you can test with apple and banana images the LBP algorithm restricts to convert a grayscale image first 
+ You can test with apple and banana images the LBP algorithm restricts to convert a grayscale image first it 's handled in ('Test.cpp')
 ---
 
 ## ⚙️ Tech Stack
